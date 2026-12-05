@@ -1,0 +1,20 @@
+{
+  "name": "dev-utils",
+  "version": "1.0.0",
+  "description": "JavaScript utility library",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abhishekwx7/dev-utils.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/abhishekwx7/dev-utils/issues"
+  },
+  "homepage": "https://github.com/abhishekwx7/dev-utils#readme"
+}
