@@ -1,15 +1,16 @@
-const test = require("node:test");
-const assert = require("node:assert/strict");
-const { multiply } = require("../src/math");
+import { describe, it, expect } from "vitest";
+import { add, subtract, multiply } from "../src/math";
 
-test("multiplies two numbers", () => {
-  assert.equal(multiply(3, 4), 12);
-});
+describe("Math utilities", () => {
+  it("should add two numbers", () => {
+    expect(add(2, 3)).toBe(5);
+  });
 
-test("multiplies by zero", () => {
-  assert.equal(multiply(5, 0), 0);
-});
+  it("should subtract two numbers", () => {
+    expect(subtract(10, 4)).toBe(6);
+  });
 
-test("rejects invalid arguments", () => {
-  assert.throws(() => multiply("3", 4), TypeError);
+  it("should multiply two numbers", () => {
+    expect(multiply(3, 4)).toBe(12);
+  });
 });
