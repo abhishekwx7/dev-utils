@@ -1,3 +1,3 @@
 export function isValidUsername(username) {
-  return username.length >= 3;
+  return username.trim().length > 0 && username.length >= 3;
 }
