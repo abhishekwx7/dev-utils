@@ -3,8 +3,10 @@
   "version": "1.0.0",
   "description": "JavaScript utility library",
   "main": "index.js",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "vitest run",
+    "test:watch": "vitest"
   },
   "repository": {
     "type": "git",
@@ -16,5 +18,11 @@
   "bugs": {
     "url": "https://github.com/abhishekwx7/dev-utils/issues"
   },
-  "homepage": "https://github.com/abhishekwx7/dev-utils#readme"
+  "homepage": "https://github.com/abhishekwx7/dev-utils#readme",
+  "directories": {
+    "test": "tests"
+  },
+  "devDependencies": {
+    "vitest": "^5.1.2"
+  }
 }
